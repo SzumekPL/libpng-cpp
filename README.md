@@ -211,7 +211,7 @@ on purpose. They are fixes:
 <br>
 
 You need CMake 3.24 or newer and a compiler with C++17 or newer. With FetchContent, CMake downloads libpng (git, the
-release tag from the first `GIT_TAG` in `CMakeLists.txt`) and zlib 1.3.2, and builds one static library from them,
+release tag from the first `GIT_TAG` in `CMakeLists.txt`) and zlib 1.4, and builds one static library from them,
 without the libpng programs and tests. You do not need a system zlib or libpng. It also downloads two headers that
 replace missing types in C++17: [tl::expected](https://github.com/TartanLlama/expected) v1.3.1 and
 [span-lite](https://github.com/martinmoene/span-lite) v0.11.0. C++23 does not use them.
