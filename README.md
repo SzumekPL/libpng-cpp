@@ -241,7 +241,7 @@ ctest --test-dir build -C Release --output-on-failure
 - **Upstream** (`.github/workflows/upstream.yml`) checks every Monday if there is a newer libpng release tag.
   If yes, it updates the first `GIT_TAG`, builds, runs the tests and opens an issue
   `Upstream <tag>: tests passed/failed` with the result and a ready change for `CMakeLists.txt` (one issue for each
-  release). You can also start it by hand (Actions → Upstream → Run workflow). It does not watch the zlib tag.
+  release). You can also start it by hand (Actions → Upstream → Run workflow). It watches and updates the zlib tag in the same way.
 
 </details>
 
